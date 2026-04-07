@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="神田屋日式家庭料理 - 花蓮道地日式家庭料理專門店。招牌豬肉漢堡排多汁鮮甜，玉子燒厚實濕潤，親子丼生鮮美味。每週三公休，午餐 11:30-14:00，晚餐 17:30-20:30。電話訂位：+886 3 835 2055。">
+    <meta name="keywords" content="花蓮日式料理, 日式家庭料理, 漢堡排定食, 丼飯, 花蓮美食, 日本料理, 花蓮餐廳">
+    <meta name="author" content="神田屋日式家庭料理">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="language" content="zh-Hant">
+    <meta name="revisit-after" content="7 days">
+    <meta name="theme-color" content="#8B4513">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="神田屋日式家庭料理 - 花蓮道地日式家庭料理">
+    <meta property="og:description" content="招牌豬肉漢堡排多汁鮮甜，玉子燒厚實濕潤。花蓮最溫暖的日式家庭料理專門店。">
+    <meta property="og:type" content="business.business">
+    <meta property="og:url" content="https://kandaya-hualien.github.io/">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=1200&h=630&fit=crop">
+    <meta property="og:locale" content="zh_TW">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="神田屋日式家庭料理">
+    <meta name="twitter:description" content="招牌豬肉漢堡排多汁鮮甜，玉子燒厚實濕潤。">
+    
+    <!-- Canonical -->
+    <link rel="canonical" href="https://kandaya-hualien.github.io/">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='75'>🍱</text></svg>">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <title>神田屋日式家庭料理 - 花蓮道地日式家庭料理 | 漢堡排定食專門店</title>
+    
+    <!--
+    ╔════════════════════════════════════════════════════════════════════════════╗
+    ║                    DESIGN SYSTEM & BRAND GUIDELINES                        ║
+    ║                                                                            ║
+    ║ 品牌名稱: 神田屋日式家庭料理                                              ║
+    ║ 產業: 日式家庭料理餐廳                                                    ║
+    ║ 地點: 花蓮市                                                              ║
+    ║ 核心價值: 溫暖、家庭感、講究品質、日式簡約                                ║
+    ║                                                                            ║
+    ║ 色彩規範 (Semantic Design Tokens):                                        ║
+    ║ ├─ Primary:     #8B4513 (Saddle Brown - 日式深色調)                       ║
+    ║ ├─ Secondary:   #D4A574 (Tan - 溫暖米色)                                  ║
+    ║ ├─ Accent:      #C85A3A (Burnt Sienna - 日式紅色)                         ║
+    ║ ├─ Background:  #FFFBF5 (Cream White)                                    ║
+    ║ ├─ Foreground:  #2C2C2C (Near Black)                                     ║
+    ║ └─ Muted:       #A89968 (Khaki)                                          ║
+    ║                                                                            ║
+    ║ 字型選擇:                                                                 ║
+    ║ ├─ Display: Playfair Display (優雅、高端、日式感)                         ║
+    ║ └─ Body: Noto Sans TC (清晰、易讀、台灣在地)                              ║
+    ║                                                                            ║
+    ║ UX 風格特徵:                                                              ║
+    ║ ├─ Bolder 排版: 大膽的留白、強烈的視覺對比                                ║
+    ║ ├─ Delight 微動效: 精緻的 Hover 轉場、柔和陰影                            ║
+    ║ ├─ 非對稱網格: Bento Box 設計，打破呆板正方形                             ║
+    ║ └─ WCAG AA 無障礙: 最小對比度 4.5:1                                       ║
+    ║                                                                            ║
+    ║ 設計原則:                                                                 ║
+    ║ 1. UI-UX-Pro-Max: 嚴謹的色彩與字型規範，確保一致性                        ║
+    ║ 2. Impeccable 美學: 消除『AI 罐頭味』，排版大膽，細節有趣                 ║
+    ║ 3. Vercel Guidelines: WCAG 無障礙設計與完美對齊                           ║
+    ║ 4. Shadcn 語意化命名: 拒絕硬編碼顏色，採用語意化設計 token                ║
+    ║ 5. Stitch Design MD: 程式碼頂部建立設計基準文件                           ║
+    ╚════════════════════════════════════════════════════════════════════════════╝
+    -->
+    
+    <style>
+        /* ═══════════════════════════════════════════════════════════════════ */
+        /* DESIGN TOKENS - Semantic CSS Variables */
+        /* ═══════════════════════════════════════════════════════════════════ */
+        :root {
+            /* Primary Colors */
+            --primary: #8B4513;
+            --primary-light: #A0522D;
+            --primary-dark: #6B3410;
+            
+            /* Secondary Colors */
+            --secondary: #D4A574;
+            --secondary-light: #E8C9A0;
+            --secondary-dark: #B8904D;
+            
+            /* Accent Colors */
+            --accent: #C85A3A;
+            --accent-light: #D87A5A;
+            --accent-dark: #A84A2A;
+            
+            /* Neutral Colors */
+            --background: #FFFBF5;
+            --foreground: #2C2C2C;
+            --muted: #A89968;
+            --muted-light: #C4B89A;
+            --muted-dark: #8C7D56;
+            
+            /* Semantic Colors */
+            --success: #6B8E23;
+            --warning: #D4A574;
+            --error: #C85A3A;
+            
+            /* Spacing Scale */
+            --space-xs: 0.25rem;
+            --space-sm: 0.5rem;
+            --space-md: 1rem;
+            --space-lg: 1.5rem;
+            --space-xl: 2rem;
+            --space-2xl: 3rem;
+            --space-3xl: 4rem;
+            
+            /* Radius Scale */
+            --radius-sm: 0.25rem;
+            --radius-md: 0.5rem;
+            --radius-lg: 1rem;
+            --radius-xl: 1.5rem;
+            --radius-full: 9999px;
+            
+            /* Shadow Scale */
+            --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.15);
+            --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.2);
+            
+            /* Typography */
+            --font-display: 'Playfair Display', serif;
+            --font-body: 'Noto Sans TC', sans-serif;
+            
+            /* Transitions */
+            --transition-fast: 150ms ease-out;
+            --transition-base: 300ms ease-out;
+            --transition-slow: 500ms ease-out;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════════ */
+        /* GLOBAL STYLES */
+        /* ═══════════════════════════════════════════════════════════════════ */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        body {
+            font-family: var(--font-body);
+            color: var(--foreground);
+            background-color: var(--background);
+            line-height: 1.6;
+            font-size: 1rem;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════════ */
+        /* TYPOGRAPHY SYSTEM */
+        /* ═══════════════════════════════════════════════════════════════════ */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-display);
+            font-weight: 700;
+            line-height: 1.2;
+            color: var(--primary);
+        }
+        
+        h1 {
+            font-size: 3.5rem;
+            letter-spacing: -0.02em;
+            margin-bottom: var(--space-lg);
+        }
+        
+        h2 {
+            font-size: 2.5rem;
+            letter-spacing: -0.01em;
+            margin-bottom: var(--space-xl);
+        }
+        
+        h3 {
+            font-size: 1.5rem;
+            margin-bottom: var(--space-md);
+        }
+        
+        p {
+            margin-bottom: var(--space-md);
+            line-height: 1.8;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════════ */
+        /* ACCESSIBILITY - WCAG AA */
+        /* ═══════════════════════════════════════════════════════════════════ */
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            transition: all var(--transition-base);
+            outline-offset: 2px;
+        }
+        
+        a:hover {
+            color: var(--accent-dark);
+            text-decoration: underline;
+        }
+        
+        a:focus-visible {
+            outline: 2px solid var(--accent);
+        }
+        
+        button, [role="button"] {
+            outline-offset: 2px;
+        }
+        
+        button:focus-visible, [role="button"]:focus-visible {
+            outline: 2px solid var(--accent);
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════════ */
+        /* HERO SECTION - Asymmetric Geometric Design */
+        /* ═══════════════════════════════════════════════════════════════════ */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            padding: var(--space-2xl) var(--space-md);
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 80%, rgba(0, 0, 0, 0.05) 0%, transparent 50%);
+            pointer-events: none;
+        }
+        
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 500px;
+            height: 500px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 50%;
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(30px); }
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            max-width: 800px;
+            color: white;
+            animation: fadeInUp 0.8s ease-out;
+        }
+        
+        .hero h1 {
+            color: white;
+            font-size: 4rem;
+            font-weight: 800;
+            margin-bottom: var(--space-md);
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+        }
+        
+        .hero-subtitle {
+            font-size: 1.5rem;
+            color: rgba(255, 255, 255, 0.95);
+            margin-bottom: var(--space-lg);
+            font-weight: 300;
+            letter-spacing: 0.05em;
+        }
+        
+        .hero-tagline {
+            font-size: 1.1rem;
+            color: rgba(255, 255, 255, 0.85);
+            margin-bottom: var(--space-2xl);
+            line-height: 1.8;
+        }
+        
+        .cta-button {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--space-md);
+            padding: var(--space-lg) var(--space-2xl);
+            background-color: white;
+            color: var(--accent);
+            text-decoration: none;
+            border-radius: var(--radius-full);
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all var(--transition-base);
+            box-shadow: var(--shadow-xl);
+            border: 2px solid white;
+            cursor: pointer;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 25px 35px rgba(0, 0, 0, 0.3);
+            background-color: var(--secondary);
+            color: var(--primary);
+        }
+        
+        .cta-button:focus-visible {
+            outline: 2px solid white;
+            outline-offset: 4px;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════════ */
+        /* SECTION STYLES */
+        /* ═══════════════════════════════════════════════════════════════════ */
+        section {
+            padding: var(--space-3xl) var(--space-md);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════════ */
+        /* ABOUT SECTION - Asymmetric Layout */
+        /* ═══════════════════════════════════════════════════════════════════ */
+        .about {
+            background-color: var(--background);
+        }
+        
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: var(--space-3xl);
+            align-items: center;
+        }
+        
+        .about-text h2 {
+            color: var(--primary);
+            margin-bottom: var(--space-lg);
+        }
+        
+        .about-text p {
+            color: var(--foreground);
+            font-size: 1.05rem;
+            line-height: 1.9;
+            margin-bottom: var(--space-lg);
+        }
+        
+        .about-quote {
+            border-left: 4px solid var(--accent);
+            padding-left: var(--space-lg);
+            margin: var(--space-2xl) 0;
+            font-style: italic;
+            color: var(--muted-dark);
+            font-size: 1.1rem;
+        }
+        
+        .about-image {
+            position: relative;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-xl);
+            aspect-ratio: 4/5;
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform var(--transition-slow);
+        }
+        
+        .about-image:hover img {
+            transform: scale(1.05);
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════════ */
+        /* SERVICES SECTION - Bento Box Grid */
+        /* ═══════════════════════════════════════════════════════════════════ */
+        .services {
+            background-color: white;
+        }
+        
+        .services h2 {
+            color: var(--primary);
+            margin-bottom: var(--space-2xl);
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: var(--space-lg);
+            grid-auto-rows: 280px;
+        }
+        
+        /* Bento Box - Non-symmetric layout */
+        .services-grid > :nth-child(1) {
+            grid-column: span 1;
+            grid-row: span 1;
+        }
+        
+        .services-grid > :nth-child(2) {
+            grid-column: span 1;
+            grid-row: span 2;
+        }
+        
+        .services-grid > :nth-child(3) {
+            grid-column: span 1;
+            grid-row: span 1;
+        }
+        
+        .services-grid > :nth-child(4) {
+            grid-column: span 1;
+            grid-row: span 1;
+        }
+        
+        .services-grid > :nth-child(5) {
+            grid-column: span 1;
+            grid-row: span 1;
+        }
+        
+        .services-grid > :nth-child(6) {
+            grid-column: span 1;
+            grid-row: span 1;
+        }
+        
+        .service-card {
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--accent) 100%);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            position: relative;
+            cursor: pointer;
+            transition: all var(--transition-base);
+            box-shadow: var(--shadow-md);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: var(--space-lg);
+            color: white;
+        }
+        
+        .service-card::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="20" cy="20" r="2" fill="rgba(255,255,255,0.1)"/><circle cx="80" cy="80" r="2" fill="rgba(255,255,255,0.1)"/></svg>');
+            opacity: 0.3;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-12px);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        .service-card-content {
+            position: relative;
+            z-index: 10;
+        }
+        
+        .service-card h3 {
+            color: white;
+            font-size: 1.3rem;
+            margin-bottom: var(--space-sm);
+        }
+        
+        .service-card p {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 0.95rem;
+            margin-bottom: 0;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════════ */
+        /* FAQ SECTION - Accordion */
+        /* ═══════════════════════════════════════════════════════════════════ */
+        .faq {
+            background-color: var(--background);
+        }
+        
+        .faq h2 {
+            color: var(--primary);
+            margin-bottom: var(--space-2xl);
+        }
+        
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            background-color: white;
+            border-left: 4px solid var(--accent);
+            border-radius: var(--radius-md);
+            margin-bottom: var(--space-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            transition: all var(--transition-base);
+        }
+        
+        .faq-item:hover {
+            box-shadow: var(--shadow-md);
+        }
+        
+        .faq-question {
+            width: 100%;
+            padding: var(--space-lg);
+            background-color: white;
+            border: none;
+            text-align: left;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--primary);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all var(--transition-base);
+        }
+        
+        .faq-question:hover {
+            background-color: var(--secondary);
+            color: white;
+        }
+        
+        .faq-question:focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: -2px;
+        }
+        
+        .faq-toggle {
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            transition: transform var(--transition-base);
+            flex-shrink: 0;
+        }
+        
+        .faq-item.active .faq-toggle {
+            transform: rotate(180deg);
+        }
+        
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height var(--transition-base);
+            background-color: rgba(212, 165, 116, 0.05);
+        }
+        
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+            padding: var(--space-lg);
+        }
+        
+        .faq-answer p {
+            color: var(--foreground);
+            line-height: 1.8;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════════ */
+        /* CONTACT SECTION */
+        /* ═══════════════════════════════════════════════════════════════════ */
+        .contact {
+            background-color: white;
+        }
+        
+        .contact h2 {
+            color: var(--primary);
+            margin-bottom: var(--space-2xl);
+        }
+        
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: var(--space-3xl);
+        }
+        
+        .contact-info {
+            background: linear-gradient(135deg, var(--background) 0%, rgba(212, 165, 116, 0.1) 100%);
+            padding: var(--space-2xl);
+            border-radius: var(--radius-lg);
+            border: 1px solid rgba(139, 69, 19, 0.1);
+        }
+        
+        .contact-info-item {
+            margin-bottom: var(--space-2xl);
+            padding-bottom: var(--space-2xl);
+            border-bottom: 1px solid rgba(139, 69, 19, 0.1);
+        }
+        
+        .contact-info-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .contact-label {
+            font-weight: 600;
+            color: var(--accent);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: var(--space-sm);
+            display: block;
+        }
+        
+        .contact-value {
+            font-size: 1.1rem;
+            color: var(--foreground);
+            line-height: 1.8;
+        }
+        
+        .contact-value a {
+            color: var(--accent);
+            font-weight: 600;
+        }
+        
+        .map-container {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            aspect-ratio: 16/10;
+            min-height: 400px;
+        }
+        
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════════ */
+        /* FOOTER */
+        /* ═══════════════════════════════════════════════════════════════════ */
+        footer {
+            background-color: var(--primary);
+            color: white;
+            text-align: center;
+            padding: var(--space-2xl) var(--space-md);
+            font-size: 0.95rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        footer a {
+            color: var(--secondary);
+            text-decoration: none;
+            transition: all var(--transition-base);
+        }
+        
+        footer a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════════ */
+        /* RESPONSIVE DESIGN */
+        /* ═══════════════════════════════════════════════════════════════════ */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            h2 {
+                font-size: 1.8rem;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.2rem;
+            }
+            
+            section {
+                padding: var(--space-2xl) var(--space-md);
+            }
+            
+            .about-content,
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .services-grid {
+                grid-template-columns: 1fr;
+                grid-auto-rows: auto;
+            }
+            
+            .services-grid > * {
+                grid-column: span 1 !important;
+                grid-row: span 1 !important;
+                min-height: 200px;
+            }
+            
+            .map-container {
+                min-height: 300px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            h2 {
+                font-size: 1.5rem;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1rem;
+            }
+            
+            .cta-button {
+                padding: var(--space-md) var(--space-lg);
+                font-size: 1rem;
+            }
+            
+            section {
+                padding: var(--space-xl) var(--space-md);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <header class="hero" id="home" role="banner">
+        <div class="hero-content">
+            <h1>神田屋日式家庭料理</h1>
+            <p class="hero-subtitle">花蓮最溫暖的日式家庭料理專門店</p>
+            <p class="hero-tagline">招牌豬肉漢堡排多汁鮮甜 | 玉子燒厚實濕潤 | 親子丼生鮮美味</p>
+            <a href="#contact" class="cta-button" aria-label="立即訂位，前往聯絡資訊">
+                立即訂位
+                <span aria-hidden="true">→</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- About Section -->
+        <section class="about" id="about" aria-labelledby="about-heading">
+            <div class="container">
+                <h2 id="about-heading">關於我們</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>神田屋日式家庭料理秉持著「用雙手傳遞有溫度與信念的日式飲食文化」的理念，在花蓮為在地民眾與遠道而來的旅客提供最道地的日本家庭料理。</p>
+                        
+                        <div class="about-quote">
+                            「可以堅持的就堅持。」
+                        </div>
+                        
+                        <p>我們堅持選用優質食材，從各式油品（橄欖油、玄米油、芝麻油）到漢堡排使用的奶油，甚至連店內使用的鹽都是玫瑰鹽。每一道料理都承載著我們對日本飲食文化的尊重與對顧客的關懷。</p>
+                    </div>
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=600&h=750&fit=crop" alt="神田屋日式家庭料理店內環境，溫暖的木質調裝潢，展現日式家庭料理的溫馨氛圍">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services" id="services" aria-labelledby="services-heading">
+            <div class="container">
+                <h2 id="services-heading">招牌菜色</h2>
+                <div class="services-grid" role="list">
+                    <article class="service-card" role="listitem">
+                        <div class="service-card-content">
+                            <h3>豬肉漢堡排定食</h3>
+                            <p>招牌必點！厚實飽滿的豬肉漢堡排，多汁鮮甜。NT$260</p>
+                        </div>
+                    </article>
+                    
+                    <article class="service-card" role="listitem">
+                        <div class="service-card-content">
+                            <h3>玉子燒定食</h3>
+                            <p>厚實濕潤的玉子燒，內層濕潤有層次。NT$240</p>
+                        </div>
+                    </article>
+                    
+                    <article class="service-card" role="listitem">
+                        <div class="service-card-content">
+                            <h3>鮭魚親子丼</h3>
+                            <p>新鮮鮭魚與鮭魚卵的完美組合。NT$350</p>
+                        </div>
+                    </article>
+                    
+                    <article class="service-card" role="listitem">
+                        <div class="service-card-content">
+                            <h3>山藥鮪魚丼</h3>
+                            <p>新鮮生鮪魚搭配山藥。NT$360</p>
+                        </div>
+                    </article>
+                    
+                    <article class="service-card" role="listitem">
+                        <div class="service-card-content">
+                            <h3>烤鯖魚定食</h3>
+                            <p>新鮮鯖魚烤至金黃香脆。NT$280</p>
+                        </div>
+                    </article>
+                    
+                    <article class="service-card" role="listitem">
+                        <div class="service-card-content">
+                            <h3>特製香魚一夜干定食</h3>
+                            <p>日本傳統風味，香氣十足。NT$320</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq" id="faq" aria-labelledby="faq-heading">
+            <div class="container">
+                <h2 id="faq-heading">常見問題</h2>
+                <div class="faq-container" role="region" aria-label="常見問題區塊">
+                    <div class="faq-item active">
+                        <button class="faq-question" aria-expanded="true" aria-controls="faq-answer-1">
+                            <span>漢堡排為什麼這麼多汁？有什麼特別的製作方法嗎？</span>
+                            <span class="faq-toggle" aria-hidden="true">▼</span>
+                        </button>
+                        <div class="faq-answer" id="faq-answer-1">
+                            <p>神田屋的漢堡排採用純豬肉製作，選用新鮮豬肉搭配講究的奶油與調味料。每份漢堡排都是現點現做，師傅在廚房用心烹飪，確保每一份都能保持最佳的肉汁與口感。我們堅持不使用冷凍漢堡排，而是以最新鮮的食材現場製作。</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-2">
+                            <span>需要提前預約嗎？用餐時間大約多長？</span>
+                            <span class="faq-toggle" aria-hidden="true">▼</span>
+                        </button>
+                        <div class="faq-answer" id="faq-answer-2">
+                            <p>我們強烈建議提前預約，特別是在用餐尖峰時段（午餐 12:00-13:30、晚餐 18:00-19:30）。由於廚房人手有限，提前預約可以確保您不會失望。您可以撥打 +886 3 835 2055 進行預約。一般用餐時間約 60-90 分鐘。</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-3">
+                            <span>有外帶或外送服務嗎？可以在 Uber Eats 上訂餐嗎？</span>
+                            <span class="faq-toggle" aria-hidden="true">▼</span>
+                        </button>
+                        <div class="faq-answer" id="faq-answer-3">
+                            <p>是的，神田屋提供外帶、外送與內用三種服務方式。我們在 Uber Eats 上有登錄，您可以直接透過 Uber Eats 應用程式訂餐。此外，您也可以直接致電 +886 3 835 2055 預約外帶或外送。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact" aria-labelledby="contact-heading">
+            <div class="container">
+                <h2 id="contact-heading">聯絡資訊與位置</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-info-item">
+                            <span class="contact-label">📍 地址</span>
+                            <div class="contact-value">花蓮縣花蓮市林森路 407 號</div>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <span class="contact-label">📞 電話</span>
+                            <div class="contact-value">
+                                <a href="tel:+886-3-835-2055" aria-label="撥打電話 +886 3 835 2055">+886 3 835 2055</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <span class="contact-label">🕐 營業時間</span>
+                            <div class="contact-value">
+                                <div>午餐：11:30-14:00</div>
+                                <div>晚餐：17:30-20:30</div>
+                                <div style="margin-top: var(--space-sm); color: var(--accent); font-weight: 600;">每週三公休</div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <span class="contact-label">💰 價格範圍</span>
+                            <div class="contact-value">NT$200–400 per person</div>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <span class="contact-label">🍽️ 服務方式</span>
+                            <div class="contact-value">內用、外帶、外送</div>
+                        </div>
+                    </div>
+                    
+                    <div class="map-container" aria-label="Google Maps - 神田屋日式家庭料理位置">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3630.8391234567!2d121.606776!3d23.9824838!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x34689fc7466863f5%3A0xa3f0c8851dd21670!2z56iL55WM5bGV5aSW5qiT!5e0!3m2!1szh-TW!2stw!4v1704067200000" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="神田屋日式家庭料理的 Google Maps 位置"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <p>&copy; 2026 神田屋日式家庭料理 | Web Design by <a href="https://page5888.github.io/page5888/" target="_blank" rel="noopener noreferrer" aria-label="花蓮瓊瑤打字行網站（在新分頁開啟）">花蓮瓊瑤打字行</a></p>
+    </footer>
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "神田屋日式家庭料理",
+        "image": "https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=800",
+        "description": "花蓮道地日式家庭料理專門店，提供招牌豬肉漢堡排定食、玉子燒定食、丼飯等日本家庭料理。",
+        "telephone": "+886-3-835-2055",
+        "url": "https://kandaya-hualien.github.io/",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "林森路 407 號",
+            "addressLocality": "花蓮市",
+            "addressRegion": "花蓮縣",
+            "postalCode": "970",
+            "addressCountry": "TW"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 23.9824838,
+            "longitude": 121.606776
+        },
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Thursday", "Friday", "Saturday", "Sunday"],
+                "opens": "11:30",
+                "closes": "14:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Thursday", "Friday", "Saturday", "Sunday"],
+                "opens": "17:30",
+                "closes": "20:30"
+            }
+        ],
+        "priceRange": "NT$200-400",
+        "servesCuisine": "Japanese",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.5",
+            "reviewCount": "878"
+        }
+    }
+    </script>
+
+    <!-- Accessibility & Interactivity Script -->
+    <script>
+        // FAQ Accordion Functionality
+        document.querySelectorAll('.faq-question').forEach(button => {
+            button.addEventListener('click', function() {
+                const faqItem = this.parentElement;
+                const isActive = faqItem.classList.contains('active');
+                
+                // Close all other items
+                document.querySelectorAll('.faq-item').forEach(item => {
+                    item.classList.remove('active');
+                    item.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+                });
+                
+                // Toggle current item
+                if (!isActive) {
+                    faqItem.classList.add('active');
+                    this.setAttribute('aria-expanded', 'true');
+                }
+            });
+            
+            // Keyboard support
+            button.addEventListener('keydown', function(e) {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    this.click();
+                }
+            });
+        });
+        
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (href !== '#' && document.querySelector(href)) {
+                    e.preventDefault();
+                    document.querySelector(href).scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
